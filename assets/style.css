@@ -355,3 +355,4 @@ a.chip:hover{border-color:var(--blue);color:var(--blue);transform:translateY(-2p
 /* Phones turned sideways */
 @media (max-height:500px) and (orientation:landscape){.hero{padding-top:36px}.hero-art{display:none}.menu.open{max-height:calc(100vh - 76px)}}
 img,svg{max-width:100%}
+.price-card .price-ask{margin:1rem 0 1.2rem;font-weight:600;color:var(--blue);font-size:.95rem}
