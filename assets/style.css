@@ -226,3 +226,132 @@ section{padding:100px 0}
 .course .why{margin-top:1.4rem;background:var(--bg);border-radius:var(--r-sm);padding:1rem;font-size:.93rem;color:var(--ink)}
 @media (max-width:1000px){.courses{grid-template-columns:1fr}}
 @media (min-width:1001px){.services-grid>.svc-card:last-child:nth-child(3n+1){grid-column:1/-1}}
+
+/* === v2 additions === */
+/* Menu: more items, so tighter spacing and an earlier collapse */
+.menu{gap:1.35rem}
+.menu > li > a{font-size:.92rem;white-space:nowrap}
+.menu-cta{display:none}
+.drop-more{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:.3rem 1rem;border-top:1px solid var(--line);margin-top:6px;padding:10px .75rem 2px;font-size:.85rem;color:var(--muted)}
+.drop .drop-more a{display:inline;padding:0;font-size:.85rem;color:var(--blue);font-weight:600}
+.drop .drop-more a:hover{background:none;text-decoration:underline}
+@media (max-width:1240px){.nav-cta .btn{display:none}}
+@media (max-width:1100px){
+  .menu{display:none}
+  .burger{display:block}
+  .menu.open{display:flex;flex-direction:column;align-items:flex-start;gap:0;position:absolute;top:76px;left:0;right:0;background:var(--navy);padding:10px 24px 24px;border-bottom:1px solid rgba(255,255,255,.08);max-height:calc(100vh - 76px);overflow-y:auto}
+  .menu.open > li{width:100%;padding:.8rem 0;border-bottom:1px solid rgba(255,255,255,.06)}
+  .menu.open .drop{position:static;opacity:1;visibility:visible;transform:none;width:100%;grid-template-columns:1fr 1fr;background:transparent;box-shadow:none;padding:.5rem 0 0}
+  .menu.open .drop a{color:#cfdbe8;padding:.45rem 0}
+  .menu.open .drop .ic{background:rgba(255,255,255,.06);color:var(--sky)}
+  .menu.open .drop-more{border-color:rgba(255,255,255,.08);padding:10px 0 0;color:#8ea3ba}
+  .menu.open .drop .drop-more a{color:var(--sky)}
+  .menu.open .menu-cta{display:block;border-bottom:0;padding-top:1.2rem}
+  .menu.open .menu-cta .btn{color:#fff}
+}
+@media (max-width:620px){.menu.open .drop{grid-template-columns:1fr}}
+
+/* Hero extras */
+.hero .plain{color:var(--sky);font-weight:500;margin-top:1rem}
+.trust-row{flex-wrap:wrap}
+.academy-note{text-align:center;margin-top:2rem;color:var(--muted)}
+.academy-note a,.text-link{color:var(--blue);font-weight:600}
+.academy-note a:hover,.text-link:hover{text-decoration:underline}
+a.chip{transition:.2s}
+a.chip:hover{border-color:var(--blue);color:var(--blue);transform:translateY(-2px)}
+
+/* Our work teaser art */
+.work-art{background:var(--navy);border-radius:var(--r-lg);padding:22px;box-shadow:var(--shadow)}
+.work-art .browser{display:flex;gap:6px;margin-bottom:16px}
+.work-art .browser span{width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,.25)}
+.work-art-body{background:#fff;border-radius:var(--r-md);padding:22px;display:grid;gap:12px}
+.wa-block{height:120px;border-radius:14px}
+.wa-line{height:12px;border-radius:6px;background:var(--bg)}
+.wa-line.short{width:60%}
+.wa-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.wa-grid i{height:70px;border-radius:12px}
+
+/* Pricing */
+.price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:46px;align-items:stretch}
+.price-card{position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--r-md);padding:34px 28px;display:flex;flex-direction:column}
+.price-card.popular{border:2px solid var(--blue);box-shadow:var(--shadow)}
+.price-card .tag{position:absolute;top:-13px;left:28px;right:auto}
+.price-card .tier{font-size:.75rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.price-card h3{margin-top:.4rem}
+.price-card .price{margin:1rem 0 1.2rem;display:flex;align-items:baseline;gap:.3rem}
+.price-card .price b{font-family:'Poppins';font-size:2.6rem;color:var(--navy);line-height:1}
+.price-card .price span{color:var(--muted)}
+.price-card .checklist{flex:1;gap:.7rem;font-size:.96rem;margin-top:0}
+.price-card .checklist svg{width:20px;height:20px}
+.price-card .more-li{color:var(--muted);padding-left:32px}
+.price-card .btn{margin-top:1.6rem;justify-content:center}
+.btn-outline{border:1.5px solid var(--blue);color:var(--blue);background:transparent}
+.btn-outline:hover{background:var(--blue);color:#fff}
+.price-note{margin-top:1.8rem;color:var(--muted);font-size:.95rem}
+.price-note .text-link{margin-left:.3rem}
+
+/* About / prose */
+.prose{max-width:860px;margin-left:auto;margin-right:auto}
+.prose p{color:var(--muted);font-size:1.08rem;margin-top:1.1rem}
+.prose h2{max-width:700px}
+
+/* Case study */
+.case-blocks{display:grid;gap:18px;margin-top:40px}
+.case-block{display:flex;gap:22px;border:1px solid var(--line);border-radius:var(--r-md);padding:28px}
+.case-block .dot{width:52px;height:52px;flex:none;border-radius:14px;display:grid;place-items:center;color:#fff}
+.case-block .dot svg{width:26px;height:26px}
+.case-block p{color:var(--muted);margin-top:.4rem}
+.case-block .checklist{margin-top:1rem;gap:.5rem;font-size:.96rem}
+.case-block .checklist svg{width:20px;height:20px}
+.case-note{margin-top:2rem;color:var(--muted);text-align:center}
+
+/* Industry pages */
+.ind-focus{grid-template-columns:repeat(2,1fr)}
+.note-card{background:var(--navy);color:#cfdbe8;border-radius:var(--r-lg);padding:40px}
+.note-card h3{color:#fff;margin-bottom:.8rem}
+.other-ind{margin-top:2.4rem;color:var(--muted);line-height:2}
+
+@media (max-width:1000px){.price-grid{grid-template-columns:1fr;max-width:520px;margin-left:auto;margin-right:auto}}
+@media (max-width:620px){.ind-focus{grid-template-columns:1fr}.case-block{flex-direction:column;padding:22px}.note-card{padding:30px 22px}}
+@media (min-width:1001px){.services-grid.ind-focus>.svc-card:last-child:nth-child(3n+1){grid-column:auto}}
+
+/* === All screen sizes === */
+/* Big monitors and TVs: scale everything up so the page doesn't look tiny */
+@media (min-width:1600px){html{font-size:18px}body{font-size:19px}:root{--max:1360px}.drop{width:620px}}
+@media (min-width:2200px){html{font-size:21px}body{font-size:22px}:root{--max:1640px}.drop{width:720px}.nav{height:90px}.logo-mark{width:46px;height:46px}.hero-art{max-width:560px}}
+/* Tablets and touch laptops: hover menus don't work with fingers, so use the tap menu */
+@media (hover:none) and (max-width:1400px){
+  .menu{display:none}.nav-cta .btn{display:none}.burger{display:block}
+  .menu.open{display:flex;flex-direction:column;align-items:flex-start;gap:0;position:absolute;top:76px;left:0;right:0;background:var(--navy);padding:10px 24px 24px;border-bottom:1px solid rgba(255,255,255,.08);max-height:calc(100vh - 76px);overflow-y:auto}
+  .menu.open > li{width:100%;padding:.8rem 0;border-bottom:1px solid rgba(255,255,255,.06)}
+  .menu.open .drop{position:static;opacity:1;visibility:visible;transform:none;width:100%;grid-template-columns:1fr 1fr;background:transparent;box-shadow:none;padding:.5rem 0 0}
+  .menu.open .drop a{color:#cfdbe8;padding:.45rem 0}
+  .menu.open .drop .ic{background:rgba(255,255,255,.06);color:var(--sky)}
+  .menu.open .drop-more{border-color:rgba(255,255,255,.08);padding:10px 0 0;color:#8ea3ba}
+  .menu.open .drop .drop-more a{color:var(--sky)}
+  .menu.open .menu-cta{display:block;border-bottom:0;padding-top:1.2rem}
+}
+/* Tablets: smaller hero picture */
+@media (max-width:1100px){.hero-art{max-width:340px;margin:30px auto 0}}
+/* Phones */
+@media (max-width:620px){
+  .wrap{padding-left:max(18px,env(safe-area-inset-left));padding-right:max(18px,env(safe-area-inset-right))}
+  .hero{padding-top:48px}
+  .hero .actions{flex-direction:column;align-items:stretch}
+  .hero .actions .btn,.cta-band .btn,.note-card .btn{width:100%;justify-content:center;text-align:center}
+  .hero-art{max-width:250px}
+  .trust-row{flex-direction:column;gap:.6rem}
+  .price-card{padding:28px 20px}
+  .faq summary{font-size:1rem}
+  .crumbs{font-size:.85rem}
+}
+/* Very small phones (iPhone SE, older Android) */
+@media (max-width:360px){
+  .hero h1{font-size:2rem}
+  h2{font-size:1.6rem}
+  .logo-text{font-size:1rem}
+  .btn{padding-left:18px;padding-right:18px}
+}
+/* Phones turned sideways */
+@media (max-height:500px) and (orientation:landscape){.hero{padding-top:36px}.hero-art{display:none}.menu.open{max-height:calc(100vh - 76px)}}
+img,svg{max-width:100%}
